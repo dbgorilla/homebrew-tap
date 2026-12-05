@@ -5,13 +5,13 @@
 class Dbgorilla < Formula
   desc "DBGorilla CLI -- sign in and connect Claude Code via MCP"
   homepage "https://dbgorilla.com"
-  version "0.9.1"
+  version "0.9.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/dbgorilla/dbgorilla-cli/releases/download/v0.9.1/dbg-darwin-amd64"
-      sha256 "7262f0ef91bd8e4040732f84f08718fad147baa621d5f87601a725252cc76a6c"
+      url "https://github.com/dbgorilla/dbgorilla-cli/releases/download/v0.9.2/dbg-darwin-amd64"
+      sha256 "d631d89cc0821f69a20cfcc4792b1f92d947781ec6779cb851a37db6a3d2575a"
 
       define_method(:install) do
         bin.install Dir["dbg-*"].first => "dbgorilla"
@@ -28,8 +28,8 @@ class Dbgorilla < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/dbgorilla/dbgorilla-cli/releases/download/v0.9.1/dbg-darwin-arm64"
-      sha256 "8607c3187b53ea5ea198e000c0217ba7677a3fc44e23283f1359163a6d05a872"
+      url "https://github.com/dbgorilla/dbgorilla-cli/releases/download/v0.9.2/dbg-darwin-arm64"
+      sha256 "86c4fcf7967a138d0513760e9781c8162405ff94b5da4e69ae8ab4f99b7dca98"
 
       define_method(:install) do
         bin.install Dir["dbg-*"].first => "dbgorilla"
@@ -49,8 +49,8 @@ class Dbgorilla < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dbgorilla/dbgorilla-cli/releases/download/v0.9.1/dbg-linux-amd64"
-      sha256 "94075f2a65cf882737ba5bdf144852148beb8203fc72703dc6d4273082268afd"
+      url "https://github.com/dbgorilla/dbgorilla-cli/releases/download/v0.9.2/dbg-linux-amd64"
+      sha256 "048d43332b2f69118de19fbd9c138b8f155bd9ae42768c59065da0763d8fdb08"
       define_method(:install) do
         bin.install Dir["dbg-*"].first => "dbgorilla"
         # The raw release asset downloads without an exec bit; set it before
@@ -66,8 +66,8 @@ class Dbgorilla < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dbgorilla/dbgorilla-cli/releases/download/v0.9.1/dbg-linux-arm64"
-      sha256 "b246abb4ccabde6e55777d47a402477f81e8cfe46ebf2839bff15a697d9392dc"
+      url "https://github.com/dbgorilla/dbgorilla-cli/releases/download/v0.9.2/dbg-linux-arm64"
+      sha256 "88433a568079f7626ca4cfc8911c7e21e808c50d4a652348b57b5a7ff43cf2a2"
       define_method(:install) do
         bin.install Dir["dbg-*"].first => "dbgorilla"
         # The raw release asset downloads without an exec bit; set it before
